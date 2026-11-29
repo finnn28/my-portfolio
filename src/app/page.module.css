@@ -2003,7 +2003,6 @@
   }
 }
 
-
 .certificateList {
   display: flex;
   flex-direction: column;
@@ -2062,5 +2061,34 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 10px;
+  }
+}
+
+
+/* Fix Hero on desktop with shorter viewport heights */
+@media (min-width: 601px) and (max-height: 850px) {
+  .heroContent {
+    padding-top: 76px;
+    padding-bottom: 28px;
+  }
+
+  .intro {
+    padding-bottom: 0;
+  }
+
+  .headline {
+    margin-top: 18px;
+    margin-bottom: 18px;
+    font-size: clamp(3.6rem, 6vw, 6.4rem);
+  }
+
+  .description {
+    line-height: 1.65;
+  }
+
+  .roleBar {
+    min-height: 56px;
+    margin-top: 18px;
+    margin-bottom: 18px;
   }
 }
