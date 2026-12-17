@@ -1,0 +1,299 @@
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.aboutSection {
+  position: relative;
+  padding: clamp(80px, 11vw, 150px) var(--page-gutter);
+  background: var(--background);
+}
+
+.sectionLabel {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+/* Shared heading and paragraph rules from the original CSS */
+.aboutSection h2 {
+  margin: 35px 0 0;
+  font-size: clamp(3rem, 7.2vw, 7rem);
+  font-weight: 600;
+  line-height: 0.91;
+  letter-spacing: -0.085em;
+}
+
+.aboutSection p {
+  max-width: 340px;
+  margin: 28px 0 5px;
+  color: white;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* ========================================
+   ABOUT LAYOUT
+======================================== */
+
+.aboutLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.8fr);
+  gap: clamp(40px, 8vw, 120px);
+  align-items: start;
+  margin-top: clamp(45px, 7vw, 90px);
+}
+
+.aboutMain {
+  min-width: 0;
+}
+
+.aboutEyebrow,
+.aboutCardLabel {
+  display: block;
+  color: gray;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+}
+
+.aboutTitle {
+  margin: 26px 0 30px;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: clamp(2.8rem, 6vw, 6.2rem);
+  font-weight: 650;
+  line-height: 0.98;
+  letter-spacing: -0.085em;
+  overflow-wrap: anywhere;
+}
+
+.aboutTitle span {
+  color: #9b83bd;
+}
+
+.aboutDescription {
+  max-width: 540px;
+  margin: 0 0 18px;
+  color: white;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.92rem;
+  line-height: 1.95;
+}
+
+.aboutContactLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding-bottom: 9px;
+  color: var(--foreground, #242128);
+  border-bottom: 1px solid currentColor;
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition:
+    gap 220ms ease,
+    color 220ms ease;
+}
+
+.aboutContactLink:hover {
+  gap: 34px;
+  color: #9b83bd;
+}
+
+.aboutContactLink:focus-visible {
+  outline: 2px solid #9b83bd;
+  outline-offset: 5px;
+}
+
+/* ========================================
+   PROFILE CARDS
+======================================== */
+
+.aboutAside {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 1px solid var(--border, #dedbe2);
+}
+
+.aboutProfileCard {
+  position: relative;
+  padding: 28px 30px 30px 0;
+  border-bottom: 1px solid var(--border, #dedbe2);
+}
+
+.aboutCardNumber {
+  position: absolute;
+  top: 27px;
+  right: 0;
+  color: var(--muted-foreground, #8b8492);
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.65rem;
+}
+
+.aboutCardLabel {
+  margin-bottom: 14px;
+  font-size: 0.58rem;
+}
+
+.aboutProfileCard h3 {
+  margin: 0 0 10px;
+  color: var(--foreground, #242128);
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.4;
+}
+
+.aboutProfileCard p {
+  max-width: 380px;
+  margin: 0;
+  color: var(--muted-foreground, #77717f);
+  font-size: 0.8rem;
+  line-height: 1.85;
+}
+
+/* ========================================
+   CERTIFICATES
+======================================== */
+
+.certificateList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.certificateItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+}
+
+.certificateItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.certificateItem p {
+  flex: 1;
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.certificateButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--foreground);
+  font-family: var(--font-jetbrains-mono), monospace;
+  font-size: 0.65rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 200ms ease,
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.certificateButton:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+/* ========================================
+   RESPONSIVE — TABLET
+======================================== */
+
+@media (max-width: 760px) {
+  .aboutSection {
+    padding: 80px var(--page-gutter);
+  }
+
+  .aboutLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 50px;
+    margin-top: 42px;
+  }
+
+  .aboutTitle {
+    font-size: clamp(2.8rem, 11vw, 5rem);
+  }
+
+  .aboutDescription {
+    font-size: 0.85rem;
+  }
+
+  .aboutProfileCard {
+    padding-top: 24px;
+    padding-bottom: 25px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE — MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+  .aboutSection {
+    padding: 75px var(--page-gutter);
+  }
+
+  .sectionLabel {
+    font-size: 0.49rem;
+  }
+
+  .aboutSection h2 {
+    font-size: clamp(2.8rem, 12vw, 4.6rem);
+  }
+
+  .aboutSection p {
+    font-size: 0.85rem;
+  }
+
+  .aboutLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aboutSection,
+  .aboutLayout,
+  .aboutMain,
+  .aboutAside {
+    min-width: 0;
+    max-width: 100%;
+    margin-top: 32px;
+  }
+
+  .aboutSection {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .aboutTitle {
+    overflow-wrap: anywhere;
+  }
+
+  .certificateItem {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
